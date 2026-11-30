@@ -1,0 +1,160 @@
+ul{
+                width:100%;
+                height:50px;
+                margin:0;
+                padding:0px 10px ;
+    margin-left: -10px;
+    margin-top: -10px;
+    
+               overflow:hidden;
+                list-style-type:none;
+                background-color:#00BAFF;
+    
+            }
+ ul li{float: left;
+       display:inline;
+     
+}
+
+ ul li a{line-height: 50px;
+                   font-style: normal;
+                   padding: 0px 15px; 
+                   text-decoration:none;
+     color:#000000;
+}
+
+abbr{
+     text-decoration:none;
+    
+}  
+@font-face{
+    font-family:Tahoma;
+    src:url("Fonts/Tahoma Regular font.ttf");
+}
+@font-face{
+    font-family:Arial;
+    src:url("Fonts/Arial-Rounded-MT-Bold_4291.ttf")
+}
+table{
+   border-radius: 13px; 
+ 
+}  
+.borderleft{
+    border-top-left-radius: 13px;
+}
+.borderright{
+    border-top-right-radius: 13px;
+}
+.bottomleft{
+    border-bottom-left-radius: 13px;
+}
+.bottomright{
+    border-bottom-right-radius: 13px;
+}
+.color a {
+    color: aliceblue;
+    
+}
+input{
+    border-radius: 7px;13px;
+}
+textarea{
+    border-radius: 7px;
+
+}
+.save{
+   background:#198754;
+color:#FFFFFF;
+position: absolute;
+    left:90px;
+    width:175px;
+    height:23px;
+    margin-top: 15px;
+}
+   
+.reset{
+    background:  #dc3545 ;
+   
+    color:#FFFFFF;
+    position: absolute;
+    left:360px;
+    width:175px;
+    height:23px;
+    margin-top: 15px;
+}
+.CourseProfile{
+    margin-top: 10px;
+}
+.experianceProfile{
+    margin-top: 16px;
+}
+.icon{position:absolute;
+    right:0;
+    top:2px;
+  
+}
+h1{
+    font-family: Unispace;
+}
+.space{
+    margin:0px 40px 0px 40px;
+}
+.space b{
+    font-size: 13px;
+}
+.space2{
+    margin:25px 45px 30px 45px;
+}
+.shadow{
+    width:700;
+    height:500;
+  
+     box-shadow: 10px 10px 5px grey;
+}
+.profile{
+margin:20px 90px 60px 70px; 
+}
+table tbody{
+    font-size: 13px;
+}
+.tdMargin{
+    padding-left:8px;
+
+}
+h3 sub{
+    font-size: 12px;
+}
+.addDIV{
+     margin:25px 45px 30px 45px;
+}
+h1{
+    font-family: Unispace;
+}
+.NavFont{
+   font-family: 'Comic Sans MS',arial;
+    font-size: 12px;
+}
+h3{
+    font-family:'Arial Rounded MT';
+}
+body{
+    font-family:Tahoma;
+} 
+.note{
+    margin-top: -48px;
+}
+.date{
+    width:170px;
+}
+.Select{
+    width:175px;
+    border-radius: 7px;
+     
+}
+.file{
+    border-radius: 0px;
+ 
+}
+.padd{
+    padding-left: 15px;
+}
